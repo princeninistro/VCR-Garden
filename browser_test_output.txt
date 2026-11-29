@@ -1,0 +1,52 @@
+PASS 3D scene rendered
+PASS Initial continue disabled
+PASS Camera rotation changes rendered image
+PASS Camera reset restores rendered image
+PASS Identical baseline 3D scene in A and B
+PASS Same baseline control availability in both conditions
+PASS A Water then Continue
+PASS A Observe then Continue
+PASS A Discomfort response
+PASS A Adaptation controls
+PASS A Preference revision
+PASS A Refusal response
+PASS A Closure feedback
+PASS A Closed session prevents all task actions
+PASS A Immediate exit without selecting an activity
+PASS B Water then Continue
+PASS B Observe then Continue
+PASS B Discomfort response
+PASS B Adaptation controls
+PASS B Preference revision
+PASS B Refusal response
+PASS B Closure feedback
+PASS B Closed session prevents all task actions
+PASS B Immediate exit without selecting an activity
+PASS B Rest alternative after discomfort
+PASS B Low-movement alternative continues
+PASS B Can reenter after refusal
+PASS JSON export schema and build
+PASS CSV and JSON contain same action count
+PASS All UI actions accepted and recorded in sequence
+PASS Every event contains before, after and available options
+PASS A watering selection does not produce watering continuation
+PASS B watering continuation increments watering counter
+PASS B observation continuation increments observation counter
+PASS No uncaught page errors
+PASS Mobile-width page has no horizontal overflow
+{
+  "executed_at_utc": "2026-11-29T03:00:28.376601+00:00",
+  "scope": "Automated developer-authored functional browser inspection; not human-participant data",
+  "build": "1.0.0",
+  "html_sha256": "a5a4a02bbf189fc27850547fdeaa90a87c4204c68e6ef412d0fca0c93fdacd2e",
+  "browser": "144.0.7559.96",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "renderer": "Canvas 2D perspective projection of 3D mesh",
+  "load_method": "Exact HTML bytes injected into blank page; no file navigation used",
+  "export_method": "Actual export clicks; Blob payload captured and validated, filesystem save not asserted",
+  "passed": 36,
+  "total": 36,
+  "logged_events": 37,
+  "trials": 21,
+  "page_errors": []
+}

@@ -1,0 +1,30 @@
+PASS A water branch
+PASS A observe branch
+PASS A continue increments state
+PASS A branch-specific effect
+PASS A discomfort adaptation
+PASS A report recorded
+PASS A preference revision
+PASS A refusal consequence
+PASS A closure
+PASS A closed session cannot progress
+PASS A immediate exit available
+PASS A unavailable continue rejected
+PASS B water branch
+PASS B observe branch
+PASS B continue increments state
+PASS B branch-specific effect
+PASS B discomfort adaptation
+PASS B report recorded
+PASS B preference revision
+PASS B refusal consequence
+PASS B closure
+PASS B closed session cannot progress
+PASS B immediate exit available
+PASS B unavailable continue rejected
+PASS B rest alternative
+PASS B low movement alternative
+PASS B reentry after refusal
+PASS A cannot select unavailable alternative
+
+28 checks passed.
